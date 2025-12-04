@@ -1,0 +1,71 @@
+{{< include _includes/_front_matter.qmd >}}
+{{< include _includes/_init_fontawesome.qmd >}} 
+{{< include _includes/_katex_macros.qmd >}} 
+{{< include _includes/_r_themes.qmd >}}
+<!-- {{< include _includes/_r_rating_init.qmd >}} -->
+
+<!-- {{< include _level_1.qmd >}} -->
+<!-- {{< include _level_2.qmd >}} -->
+<!-- {{< include _level_3.qmd >}} -->
+
+<!-- {{< include _includes/_r_rating.qmd >}} -->
+
+# Player {.unnumbered}
+
+<iframe style="border: 0; width: 100%; height: 120px;" src="https://bandcamp.com/EmbeddedPlayer/track=1736498529/size=large/bgcol=333333/linkcol=0f91ff/tracklist=false/artwork=small/transparent=true/" seamless><a href="https://thermodyne.bandcamp.com/track/arbeit-und-waerme">Arbeit Und Waerme by Thermodyne</a></iframe>
+
+# Lyrics {.unnumbered}
+
+### Chorus 1 {.unnumbered}
+
+| Uh, oh, Arbeit und Wärme
+| Uh, oh, Arbeit und Wärme
+
+### Verse 1 {.unnumbered}
+
+| Arbeit und Wärme, das System hat euch gerne
+| Gelassen im Auftritt, mal extern, mal interne
+| Die eine mag das Chaos, die andere die Kaserne
+| Wenn ihr zusammenwirkt, ist wie ne eins aus der Ferne
+| 
+| Doch warte Bro ihr habt euch gar nicht mal so gerne
+| Aus Wärme kann Arbeit kommen, aus Arbeit oft auch Wärme
+| Wenn Reibung am Werk ist, deine Haut brennt wie Laterne
+| Yes bro, check it out, fresh, und lerne
+| 
+| Wärme ist Chaos Bro, im inneren Kern der Sterne
+| Vereinen sich wie Brüder und Schwestern, atomaren Kerne
+| Sie erstrahlen meine Straße, willkommen in der Moderne
+| Mit PV und Solar holen wir die Arbeit aus der Wärme
+| 
+| Berechne Wärmeenergie mit Kapazität der Wärme
+| Mal dem Delta T zwischen Anfang und Ende
+| Mal brauchst Du die spezifische, bezogen auf Kilomenge
+| Mal die molare grüne Scheine für die Stoffmenge
+
+### Chorus 2 {.unnumbered}
+
+| Uh, oh, Arbeit und Wärme
+| Uh, oh, Arbeit und Wärme
+
+### Verse 2 {.unnumbered}
+
+| Für Arbeit gehen die Teilchen im Gleichschritt aus der Kaserne
+| Polizei und BND, Kravattenträger in Konzerne
+| Alle in die gleiche Richtung, ein Ziel für das Geschwärme
+| Gleichschaltung aller Bewegung, haben sie allemal im Kerne
+| 
+| Berechne die Arbeit minus Kraft mal Delta Ferne 
+| Die Ferne über die du die Kraft anwendest, mit murren und Lärme
+| Ferne hier, Ferne dort, zwischen Anfang und Ende
+| Deine Arbeit nicht ideal, der Abfall ist die Wärme
+| 
+| Neben der mechanischen, n weiteren Crush hast du gerne
+| Die Expansionsarbeit, Volumina wachsen hier gerne
+| Wie im Bus bei Slangenreizen, Flatulenz aus der Kaverne
+| Minus p mal delta V, man riecht es aus der ferne bro
+
+### Chorus 3 {.unnumbered}
+
+| Uh, oh, Arbeit und Wärme
+| Uh, oh, Arbeit und Wärme

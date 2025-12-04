@@ -1,0 +1,23 @@
+---
+title: |
+    <p>![](style/mgmss_symbol_color.png){width=40px}</p>
+    Bioenergetik - Arbeit und Wärme
+subtitle: 'Was sind die Grundlagen der Lebensenergie?<br><small>Hörinhalte</small>'
+date: 2025-11-27
+date-modified: 2025-11-27
+author: Călin Aurel Drăgan
+abstract: 'Das Leben braucht offensichtlich Energie: das bloße Dasein verlangt nach Energie, selbst wenn man nichts tut. Deswegen verdienst Du die Geschichte dazu, zum Hören.'
+# bibliography: references.bib
+format: 
+    biodoc-html:
+        include-in-header: _includes/_in_header.html
+        # include-after-body: _includes/_after_body.html
+        embed-resources: false
+        self-contained-math: false
+has-fontawesome: false
+has-math: false
+has-rating: false
+show-rating: false
+# filters:
+#   - highlight-text
+---
